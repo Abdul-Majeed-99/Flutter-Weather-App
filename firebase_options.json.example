@@ -1,0 +1,9 @@
+{
+  "WEATHER_API_KEY": "replace-with-your-weatherapi-key",
+  "FIREBASE_API_KEY": "replace-with-your-firebase-api-key",
+  "FIREBASE_APP_ID": "replace-with-the-app-id-for-this-platform",
+  "FIREBASE_MESSAGING_SENDER_ID": "replace-with-your-sender-id",
+  "FIREBASE_PROJECT_ID": "replace-with-your-project-id",
+  "FIREBASE_AUTH_DOMAIN": "replace-with-your-project-id.firebaseapp.com",
+  "FIREBASE_STORAGE_BUCKET": "your-project-id.firebasestorage.app"
+}

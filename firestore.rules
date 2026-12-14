@@ -1,0 +1,30 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId}/weather_history/{cityId}/days/{dayId} {
+      allow read: if request.auth != null && request.auth.uid == userId;
+      allow create, update: if request.auth != null
+        && request.auth.uid == userId
+        && request.resource.data.keys().hasAll([
+          'city',
+          'date',
+          'temperatureC',
+          'condition',
+          'savedAt'
+        ])
+        && request.resource.data.keys().hasOnly([
+          'city',
+          'date',
+          'temperatureC',
+          'condition',
+          'savedAt'
+        ])
+        && request.resource.data.city is string
+        && request.resource.data.date is string
+        && request.resource.data.temperatureC is number
+        && request.resource.data.condition is string
+        && request.resource.data.savedAt is timestamp;
+    }
+  }
+}

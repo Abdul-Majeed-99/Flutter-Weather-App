@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Flutter: Run on Chrome",
+      "type": "process",
+      "command": "flutter",
+      "args": ["run", "-d", "chrome"],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Flutter: Get Packages",
+      "type": "process",
+      "command": "flutter",
+      "args": ["pub", "get"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Flutter: Analyze",
+      "type": "process",
+      "command": "flutter",
+      "args": ["analyze"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Flutter: Test",
+      "type": "process",
+      "command": "flutter",
+      "args": ["test"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Flutter: Build Web",
+      "type": "process",
+      "command": "flutter",
+      "args": ["build", "web"],
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}
